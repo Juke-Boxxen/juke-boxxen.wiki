@@ -14,6 +14,7 @@ Software
  - web server
  - audio engine
  - file tools (ftp??)
+ - Cloud connection (dropbox, ...)
  - browser software (backbone? angular?)
 
 Firmware
