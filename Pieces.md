@@ -15,6 +15,7 @@ Software
  - audio engine
  - file tools (ftp??)
  - Cloud connection (dropbox, ...)
+  - Note: I read somewhere that the dropbox API is relatively trivial to play with. I really like this idea (nate)
  - browser software (backbone? angular?)
 
 Firmware
