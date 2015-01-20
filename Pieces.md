@@ -2,16 +2,19 @@ Pieces that go into juke-boxxen:
 
 Hardware
  - electronic
-  - Raspberry pi
-   - need to select a model
-  - Amplifier / speakers / audio 
+  - Raspberry PI
+   - B+ is required, for compatibility with other pieces
+   - HiFiBerry DAC+ (https://www.hifiberry.com/dacplus/): provides better audio quality
+  - Amplifier / speakers / audio
+   - TBD by Josh
   - Digital I/O devices (monitor, keyboard, mouse, whatever)
  - non-electronic
   - case
    - look at old style juke boxes for general idea
+   - Desired: RGB light grid, controllable by hardware
 
 Software
- - web server
+ - web server -- let's do a node.js api?
  - audio engine
  - file tools (ftp??)
  - Cloud connection (dropbox, ...)
